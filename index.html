@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CRM Client Registration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h2 id="title">CRM Client Registration</h2>
+
+<div id="main_container">
+
+    <!-- ФОРМА -->
+    <div id="form_block">
+        <div id="form_container" class="card hidden">
+            <input id="client_name" placeholder="Client Name">
+            <input id="email" placeholder="Email">
+            <input id="company" placeholder="Company">
+
+            <select id="client_type">
+                <option value="" disabled selected hidden>Choose client type</option>
+                <option value="Individual">Individual</option>
+                <option value="Business">Business</option>
+            </select>
+
+            <button id="btn_add_12345" disabled>Add Client</button>
+            <button id="btn_duplicate">Add Client (duplicate)</button>
+
+            <div id="message"></div>
+        </div>
+    </div>
+
+    <!-- ТАБЛИЦА -->
+    <div id="table_block">
+        <table id="client_table" class="hidden">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Client</th>
+                    <th>Email</th>
+                    <th>Company</th>
+                    <th>Type</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="table_body"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
